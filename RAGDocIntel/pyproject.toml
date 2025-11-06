@@ -1,0 +1,31 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "On-Prem RAG Pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.51.0",
+    "PyPDF2",
+    "python-docx",
+    "faiss-cpu",
+    "sentence-transformers",
+    "langchain",
+    "langchain-community",
+    "transformers",
+    "torch==2.5.1+cpu",
+    "tiktoken",
+    "numpy",
+    "pandas",
+    "python-pptx>=1.0.2",
+    "docx>=0.2.4",
+    "langchain-core>=1.0.3",
+    "openpyxl>=3.1.5",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
